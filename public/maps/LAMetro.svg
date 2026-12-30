@@ -23,14 +23,30 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      inkscape:zoom="11.559729"
-     inkscape:cx="1123.8153"
-     inkscape:cy="380.5885"
+     inkscape:cx="885.7474"
+     inkscape:cy="340.18963"
      inkscape:window-width="1920"
      inkscape:window-height="1106"
      inkscape:window-x="-11"
      inkscape:window-y="-11"
      inkscape:window-maximized="1"
-     inkscape:current-layer="g154" />
+     inkscape:current-layer="g485"
+     showgrid="true">
+    <inkscape:grid
+       id="grid1"
+       units="px"
+       originx="0"
+       originy="0"
+       spacingx="1"
+       spacingy="1"
+       empcolor="#0099e5"
+       empopacity="0.30196078"
+       color="#0099e5"
+       opacity="0.14901961"
+       empspacing="5"
+       enabled="true"
+       visible="true" />
+  </sodipodi:namedview>
   <g
      id="g486">
     <g
@@ -1412,7 +1428,7 @@
            id="path126" />
       </g>
       <g
-         id="stn_i3dvja_IUD"
+         id="g1"
          transform="translate(970, 355)"
          class="station"
          data-agency-id="f-9q5-metro~losangeles~rail">
@@ -1455,7 +1471,7 @@
         </g>
       </g>
       <g
-         id="stn_W_ecB9HRKU"
+         id="80419"
          transform="translate(1025, 350)"
          class="station"
          data-agency-id="f-9q5-metro~losangeles~rail">
@@ -1498,7 +1514,7 @@
         </g>
       </g>
       <g
-         id="stn_I0gwYxFZEI"
+         id="80420"
          transform="translate(1040, 365)"
          class="station"
          data-agency-id="f-9q5-metro~losangeles~rail">
@@ -1541,7 +1557,7 @@
         </g>
       </g>
       <g
-         id="stn_AGqYg63cdK"
+         id="80421"
          transform="translate(1055, 380)"
          class="station"
          data-agency-id="f-9q5-metro~losangeles~rail">
@@ -1584,7 +1600,7 @@
         </g>
       </g>
       <g
-         id="stn_-MZifyhpju"
+         id="80422"
          transform="translate(1070, 395)"
          class="station"
          data-agency-id="f-9q5-metro~losangeles~rail">
@@ -1627,7 +1643,7 @@
         </g>
       </g>
       <g
-         id="stn_I1DfOtW4xG"
+         id="80423"
          transform="translate(1085, 410)"
          class="station"
          data-agency-id="f-9q5-metro~losangeles~rail">
@@ -1670,7 +1686,7 @@
         </g>
       </g>
       <g
-         id="stn_klsEUj95Lm"
+         id="80424"
          transform="translate(1100, 425)"
          class="station"
          data-agency-id="f-9q5-metro~losangeles~rail">
@@ -1713,7 +1729,7 @@
         </g>
       </g>
       <g
-         id="stn_M036m6__E8"
+         id="80425"
          transform="translate(1115, 440)"
          class="station"
          data-agency-id="f-9q5-metro~losangeles~rail">
@@ -1756,7 +1772,7 @@
         </g>
       </g>
       <g
-         id="stn_lPvlLXsLlm"
+         id="80426"
          transform="translate(1130, 455)"
          class="station"
          data-agency-id="f-9q5-metro~losangeles~rail">
@@ -1840,7 +1856,7 @@
         </g>
       </g>
       <g
-         id="stn_Cu8Gkyun12"
+         id="80417"
          transform="translate(955, 370)"
          class="station"
          data-agency-id="f-9q5-metro~losangeles~rail">
@@ -1883,7 +1899,7 @@
         </g>
       </g>
       <g
-         id="stn__-sKWZ-kCT"
+         id="80416"
          transform="translate(940, 385)"
          class="station"
          data-agency-id="f-9q5-metro~losangeles~rail">
@@ -1926,7 +1942,7 @@
         </g>
       </g>
       <g
-         id="stn_COTSXE-5pn"
+         id="80415"
          transform="translate(925, 400)"
          class="station"
          data-agency-id="f-9q5-metro~losangeles~rail">
@@ -1969,7 +1985,7 @@
         </g>
       </g>
       <g
-         id="stn_fT1i_oxRPD"
+         id="80414"
          transform="translate(910, 415)"
          class="station"
          data-agency-id="f-9q5-metro~losangeles~rail">
@@ -2012,7 +2028,7 @@
         </g>
       </g>
       <g
-         id="stn_YtUTIJdcnq"
+         id="80413"
          transform="translate(895, 430)"
          class="station"
          data-agency-id="f-9q5-metro~losangeles~rail">
@@ -2055,7 +2071,7 @@
         </g>
       </g>
       <g
-         id="stn_06GpT8o63A"
+         id="80412"
          transform="translate(880, 445)"
          class="station"
          data-agency-id="f-9q5-metro~losangeles~rail">
@@ -2098,7 +2114,7 @@
         </g>
       </g>
       <g
-         id="stn_JKuHP2O4zS"
+         id="80411"
          transform="translate(865, 460)"
          class="station"
          data-agency-id="f-9q5-metro~losangeles~rail">
@@ -2141,7 +2157,7 @@
         </g>
       </g>
       <g
-         id="stn_keDoBc3Jwa"
+         id="80410"
          transform="translate(850, 475)"
          class="station"
          data-agency-id="f-9q5-metro~losangeles~rail">
@@ -2184,7 +2200,7 @@
         </g>
       </g>
       <g
-         id="801101"
+         id="801100"
          transform="translate(1160, 485)"
          class="station"
          data-agency-id="f-9q5-metro~losangeles~rail">
@@ -2227,7 +2243,7 @@
         </g>
       </g>
       <g
-         id="g1"
+         id="801101"
          transform="translate(1175, 500)"
          class="station"
          data-agency-id="f-9q5-metro~losangeles~rail">
