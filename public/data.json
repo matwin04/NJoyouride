@@ -1,0 +1,119 @@
+
+{
+  "$comment": "Every agency on the map. Read by the server (server/agencies.js) and the browser (public/js/boot.js); scripts/build_stops.py reads metro.static. type: metro (LA Metro WebSockets + Swiftly), gtfs-rt (decoded by the server at /api/gtfsrt/{id}/…), gbfs (bike share). logo: Wikimedia Commons file, null when Commons has none. predictions: where stop boards and trip panels get predicted times, swiftly (api.goswift.ly, agency key in swiftly; the agency's own trip updates and timetable are the fallback) or gtfs-rt (the agency's own trip updates). color: used where the GTFS has no route colour. tripIdSuffix / routeIdPrefix: regexes stripped from realtime trip / route ids.",
+
+  "maps": {
+    "sfbay": {
+      "id": "bay",
+      "name": "BART",
+      "agency": "Multiple",
+      "type": "svg",
+      "map_file": {
+        "file": "/public/maps/bart.svg"
+      },
+      "agencies": [
+        "BART"
+      ],
+      "file": "/public/maps/bart.svg"
+    },
+
+    "losangeles": {
+      "id": "LA",
+      "name": "Los Angeles",
+      "type": "svg",
+      "file": "/public/maps/LAMetro.svg",
+      "agency": "Multiple",
+      "map_file": {
+        "file": "/public/maps/LAMetro.svg"
+      },
+
+      "transit-agencies": {
+        "lacmta-rail": {
+          "named-lines": {
+            "801": {
+              "name": "A Line",
+              "badge": "A",
+              "color": "#0072BC",
+              "icon": "https://lacmta.github.io/metro-iconography/Service_ALine.svg"
+            },
+
+            "802": {
+              "name": "B Line",
+              "badge": "B",
+              "color": "#EB131B",
+              "icon": "https://lacmta.github.io/metro-iconography/Service_BLine.svg"
+            },
+
+            "803": {
+              "name": "C Line",
+              "badge": "C",
+              "color": "#58A738",
+              "icon": "https://lacmta.github.io/metro-iconography/Service_CLine.svg"
+            },
+
+            "804": {
+              "name": "E Line",
+              "badge": "E",
+              "color": "#FDB913",
+              "icon": "https://lacmta.github.io/metro-iconography/Service_ELine2.svg"
+            },
+
+            "805": {
+              "name": "D Line",
+              "badge": "D",
+              "color": "#A05DA5",
+              "icon": "https://lacmta.github.io/metro-iconography/Service_DLine.svg"
+            },
+
+            "807": {
+              "name": "K Line",
+              "badge": "K",
+              "color": "#E56DB1",
+              "icon": "https://lacmta.github.io/metro-iconography/Service_KLine.svg"
+            }
+          },
+
+          "datasources": {
+            "static": {
+              "url": "https://gitlab.com/LACMTA/gtfs_rail/-/raw/master/gtfs_rail.zip"
+            }
+          }
+        },
+
+        "foothill-transit": {
+          "name": "Foothill Transit",
+          "predictions": "gtfs-rt",
+
+          "info": {
+            "name": "Foothill Transit",
+            "routeWord": "Line",
+            "color": "#00843D",
+            "website": "https://foothilltransit.org",
+            "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Foothill_Transit_Logo.svg"
+          },
+
+          "datasources": {
+            "realtime": {
+              "vehicles": "https://foothill_3rdparty.rideralerts.com/myStop/GTFS-Realtime.ashx?&Type=VehiclePosition",
+              "trips": "https://foothill_3rdparty.rideralerts.com/myStop/GTFS-Realtime.ashx?Type=TripUpdate",
+              "alerts": "https://foothill_3rdparty.rideralerts.com/myStop/GTFS-Realtime.ashx?Type=Alert&serverid=0"
+            },
+
+            "static": [
+              "https://foothilltransit.rideralerts.com/myStop/GTFS-Zip.ashx"
+            ]
+          }
+        }
+      },
+
+      "bikeshare-agencies": {
+        "type": "gbfs",
+        "name": "Metro Bike Share",
+        "website": "https://bikeshare.metro.net",
+        "color": "#16A34A",
+        "logo": null,
+        "gbfs": "https://gbfs.bcycle.com/bcycle_lametro/"
+      }
+    }
+  }
+}

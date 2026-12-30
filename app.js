@@ -37,10 +37,12 @@ async function getDataFile() {
 app.get("/api/maps", async (req, res) => {
     try {
         const data = await getDataFile();
-        const maps = data.maps;
-        res.json(maps);
+        res.json(data.maps);
     } catch (err) {
         console.error(err);
+        res.status(500).json({
+            error: "Failed to load maps"
+        });
     }
 });
 app.get("/api/station-info/bikeshare", async (req, res) => {
@@ -220,7 +222,7 @@ app.get("/api/eta",async(req,res)=>{
     try {
         const {stationId} = req.query;
         const url = `https://api.bart.gov/api/etd.aspx?cmd=etd&key=QMAK-PUTH-9BVT-DWEI&orig=${stationId}&json=y`;
-         const options = {method: 'GET'};
+        const options = {method: 'GET'};
         const response = await fetch(url, options);
         const data = await response.json();
         res.json(data);
