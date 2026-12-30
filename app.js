@@ -37,18 +37,15 @@ async function getDataFile() {
 app.get("/api/maps", async (req, res) => {
     try {
         const data = await getDataFile();
-        res.json(data.maps);
+        const maps = data.maps;
+        res.json(maps);
     } catch (err) {
         console.error(err);
-        res.status(500).json({
-            error: "Failed to load maps"
-        });
     }
 });
 app.get("/api/station-info/bikeshare", async (req, res) => {
     try {
         const { stationId } = req.query;
-
         const data = await getDataFile();
         const station = data.stations[stationId];
 
@@ -69,9 +66,7 @@ app.get("/api/station-info/bikeshare", async (req, res) => {
         const results = ids.map(id => {
             const stationInfo = info.data.stations.find(s => s.station_id === id);
             const stationStatus = status.data.stations.find(s => s.station_id === id);
-
             if (!stationInfo || !stationStatus) return null;
-
             return {
                 name: stationInfo.name,
                 station_id: stationId, // keep BART station id (your pattern)

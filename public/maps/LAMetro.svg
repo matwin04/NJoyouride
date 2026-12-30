@@ -22,15 +22,15 @@
      inkscape:pageopacity="0.0"
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
-     inkscape:zoom="4.0869814"
-     inkscape:cx="1034.9937"
-     inkscape:cy="429.77929"
+     inkscape:zoom="11.559729"
+     inkscape:cx="1123.8153"
+     inkscape:cy="380.5885"
      inkscape:window-width="1920"
      inkscape:window-height="1106"
      inkscape:window-x="-11"
      inkscape:window-y="-11"
      inkscape:window-maximized="1"
-     inkscape:current-layer="g485" />
+     inkscape:current-layer="g154" />
   <g
      id="g486">
     <g
@@ -1799,7 +1799,7 @@
         </g>
       </g>
       <g
-         id="stn_sFoyaGQ5pI"
+         id="80427"
          transform="translate(1145, 470)"
          class="station"
          data-agency-id="f-9q5-metro~losangeles~rail">
@@ -1830,13 +1830,11 @@
             <g
                id="g154">
               <text
-                 dy="1.5"
-                 dx="0"
                  dominant-baseline="hanging"
-                 font-size="3.75"
+                 font-size="3.75px"
                  font-family="Arial, sans-serif"
                  id="text153"
-                 style="white-space: pre;">Stn</text>
+                 style="white-space:pre">80427</text>
             </g>
           </g>
         </g>
