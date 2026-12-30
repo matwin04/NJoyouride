@@ -21,7 +21,13 @@
     "agency": "BART",
     "type": "svg",
     "file": "/public/maps/bart.svg"
-  }
+  },
+    {
+      "id": "LA",
+      "name": "Los Angeles",
+      "type": "svg",
+      "file": "/public/maps/LAMetro.svg"
+    }
 ],
 
   "stations": {
