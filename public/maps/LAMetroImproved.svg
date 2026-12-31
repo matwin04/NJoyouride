@@ -63,7 +63,7 @@
     <text class="st0" transform="translate(226.01 492.79) rotate(-45)"><tspan x="0" y="0">Expo/</tspan><tspan x="0" y="6">La Brea</tspan></text>
     <text class="st0" transform="translate(251.01 492.79) rotate(-45)"><tspan x="0" y="0">La </tspan><tspan x="0" y="6">Cienega</tspan></text>
     <text class="st0" transform="translate(278.13 494.91) rotate(-45)"><tspan x="0" y="0">Farmdale</tspan></text>
-    <text class="st1" transform="translate(302.11 491.69) rotate(-45)"><tspan x="0" y="0">Expo/</tspan><tspan x="0" y="6">Crenshaw</tspan></text>
+    <text class="st1" transform="translate(297.11 491.69) rotate(-45)"><tspan x="0" y="0">Expo/</tspan><tspan x="0" y="6">Crenshaw</tspan></text>
     <text class="st0" transform="translate(305 521.8)"><tspan x="0" y="0">MLK</tspan></text>
     <text class="st0" transform="translate(305 538.8)"><tspan x="0" y="0">Leimert</tspan><tspan x="0" y="6">Park</tspan></text>
     <text class="st0" transform="translate(305 558.8)"><tspan x="0" y="0">Hyde </tspan><tspan x="0" y="6">Park</tspan></text>
@@ -72,6 +72,14 @@
     <text class="st0" transform="translate(305 613.6)"><tspan x="0" y="0">Westchester/</tspan><tspan x="0" y="6">Veterans</tspan></text>
     <text class="st0" transform="translate(310 628.6)"><tspan x="0" y="0">LAX Transit</tspan><tspan x="0" y="6">Center</tspan></text>
     <text class="st0" transform="translate(310 643.6)"><tspan x="0" y="0">Aviation/</tspan><tspan x="0" y="6">Century</tspan></text>
+    <text class="st0" transform="translate(321.36 493.14) rotate(-45)"><tspan x="0" y="0">Expo/</tspan><tspan x="0" y="5">Western</tspan></text>
+    <text class="st0" transform="translate(346.36 493.14) rotate(-45)"><tspan x="0" y="0">Expo/</tspan><tspan x="0" y="5">Vermont</tspan></text>
+    <text class="st0" transform="translate(371.36 493.14) rotate(-45)"><tspan x="0" y="0">Expo/</tspan><tspan x="0" y="5">USC</tspan></text>
+    <path d="M375,500"/>
+    <text class="st0" transform="translate(373.04 464.3)"><tspan x="0" y="0">Jefferson/</tspan><tspan x="11.4" y="5">USC</tspan></text>
+    <text class="st0" transform="translate(377.78 443.8)"><tspan x="0" y="0">LATTC/</tspan><tspan x="-6.12" y="6">Ortho Inst.</tspan></text>
+    <text class="st1" transform="translate(384.44 421.8)"><tspan x="0" y="0">Pico</tspan></text>
+    <text class="st1" transform="translate(379.72 398.6)"><tspan x="0" y="0">7th St/</tspan><tspan x="1.67" y="5">Metro</tspan><tspan x="-.56" y="10">Center</tspan></text>
   </g>
   <g id="routes">
     <g id="_x38_03">
@@ -102,6 +110,11 @@
       <line class="st5" x1="75" y1="500" x2="100" y2="500"/>
       <line class="st5" x1="100" y1="500" x2="125" y2="500"/>
       <line class="st5" x1="125" y1="500" x2="150" y2="500"/>
+      <line class="st5" x1="300" y1="500" x2="325" y2="500"/>
+      <line class="st5" x1="325" y1="500" x2="350" y2="500"/>
+      <line class="st5" x1="350" y1="500" x2="375" y2="500"/>
+      <path class="st5" d="M375,500h15c5.52,0,10-4.48,10-10v-25"/>
+      <line class="st5" x1="400" y1="465" x2="400" y2="445"/>
     </g>
   </g>
   <g id="stops">
@@ -134,5 +147,12 @@
     <circle class="st2" cx="325" cy="665" r="2.5"/>
     <circle class="st2" cx="300" cy="675" r="2.5"/>
     <circle class="st2" cx="300" cy="697.5" r="2.5"/>
+    <circle class="st2" cx="325" cy="500" r="2.5"/>
+    <circle class="st2" cx="350" cy="500" r="2.5"/>
+    <circle class="st2" cx="375" cy="500" r="2.5"/>
+    <circle class="st2" cx="400" cy="465" r="2.5"/>
+    <circle class="st2" cx="400" cy="445" r="2.5"/>
+    <circle class="st2" cx="400" cy="420" r="2.5"/>
+    <circle class="st2" cx="400" cy="395" r="2.5"/>
   </g>
 </svg>
