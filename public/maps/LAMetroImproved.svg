@@ -51,30 +51,19 @@
     </style>
   </defs>
   <g id="canvas">
-    <line class="st5" x1="25" y1="500" x2="50" y2="500"/>
     <line class="st2" x1="150" y1="38.86" x2="150" y2="13.86"/>
     <text class="st1" transform="translate(23.04 492.02) rotate(-45)"><tspan x="0" y="0">Santa</tspan><tspan x="0" y="6">Monica</tspan></text>
     <text class="st0" transform="translate(52.03 496.01) rotate(-45)"><tspan x="0" y="0">SMC</tspan></text>
     <text class="st0" transform="translate(78.13 494.91) rotate(-45)"><tspan x="0" y="0">Bergamot</tspan></text>
-    <line class="st5" x1="50" y1="500" x2="75" y2="500"/>
-    <line class="st5" x1="75" y1="500" x2="100" y2="500"/>
     <text class="st0" transform="translate(101.01 492.79) rotate(-45)"><tspan x="0" y="0">Expo/</tspan><tspan x="0" y="6">Bundy</tspan></text>
     <text class="st0" transform="translate(126.01 492.79) rotate(-45)"><tspan x="0" y="0">Expo/</tspan><tspan x="0" y="6">Sepulveda</tspan></text>
     <text class="st0" transform="translate(153.13 494.91) rotate(-45)"><tspan x="0" y="0">Westwood</tspan></text>
-    <line class="st5" x1="100" y1="500" x2="125" y2="500"/>
-    <line class="st5" x1="125" y1="500" x2="150" y2="500"/>
     <text class="st0" transform="translate(178.13 494.91) rotate(-45)"><tspan x="0" y="0">Palms</tspan></text>
     <text class="st0" transform="translate(201.01 492.79) rotate(-45)"><tspan x="0" y="0">Culver </tspan><tspan x="0" y="6">City</tspan></text>
-    <line class="st5" x1="150" y1="500" x2="175" y2="500"/>
-    <line class="st5" x1="175" y1="500" x2="200" y2="500"/>
     <text class="st0" transform="translate(226.01 492.79) rotate(-45)"><tspan x="0" y="0">Expo/</tspan><tspan x="0" y="6">La Brea</tspan></text>
-    <line class="st5" x1="197.5" y1="500" x2="222.5" y2="500"/>
-    <line class="st5" x1="225" y1="500" x2="250" y2="500"/>
-    <line class="st5" x1="250" y1="500" x2="275" y2="500"/>
     <text class="st0" transform="translate(251.01 492.79) rotate(-45)"><tspan x="0" y="0">La </tspan><tspan x="0" y="6">Cienega</tspan></text>
     <text class="st0" transform="translate(278.13 494.91) rotate(-45)"><tspan x="0" y="0">Farmdale</tspan></text>
     <text class="st1" transform="translate(302.11 491.69) rotate(-45)"><tspan x="0" y="0">Expo/</tspan><tspan x="0" y="6">Crenshaw</tspan></text>
-    <line class="st5" x1="275" y1="500" x2="300" y2="500"/>
     <text class="st0" transform="translate(305 521.8)"><tspan x="0" y="0">MLK</tspan></text>
     <text class="st0" transform="translate(305 538.8)"><tspan x="0" y="0">Leimert</tspan><tspan x="0" y="6">Park</tspan></text>
     <text class="st0" transform="translate(305 558.8)"><tspan x="0" y="0">Hyde </tspan><tspan x="0" y="6">Park</tspan></text>
@@ -82,19 +71,41 @@
     <text class="st0" transform="translate(305 601.8)"><tspan x="0" y="0">Inglewood</tspan></text>
     <text class="st0" transform="translate(305 613.6)"><tspan x="0" y="0">Westchester/</tspan><tspan x="0" y="6">Veterans</tspan></text>
     <text class="st0" transform="translate(310 628.6)"><tspan x="0" y="0">LAX Transit</tspan><tspan x="0" y="6">Center</tspan></text>
-    <line class="st3" x1="300" y1="630" x2="300" y2="615"/>
-    <line class="st3" x1="300" y1="645" x2="300" y2="630"/>
-    <line class="st4" x1="305" y1="645" x2="305" y2="630"/>
     <text class="st0" transform="translate(310 643.6)"><tspan x="0" y="0">Aviation/</tspan><tspan x="0" y="6">Century</tspan></text>
-    <line class="st3" x1="300" y1="615" x2="300" y2="600"/>
-    <line class="st3" x1="300" y1="600" x2="300" y2="580"/>
-    <line class="st3" x1="300" y1="580" x2="300" y2="560"/>
-    <line class="st3" x1="300" y1="560" x2="300" y2="540"/>
-    <line class="st3" x1="300" y1="540" x2="300" y2="520"/>
-    <line class="st3" x1="300" y1="520" x2="300" y2="505"/>
-    <path class="st4" d="M305,645v10c0,5.52,4.48,10,10,10h10"/>
+  </g>
+  <g id="routes">
+    <g id="_x38_03">
+      <line class="st4" x1="325" y1="665" x2="355" y2="665"/>
+      <line class="st4" x1="305" y1="645" x2="305" y2="630"/>
+      <path class="st4" d="M305,645v10c0,5.52,4.48,10,10,10h10"/>
+    </g>
+    <g id="_x38_07">
+      <line class="st3" x1="300" y1="630" x2="300" y2="615"/>
+      <line class="st3" x1="300" y1="645" x2="300" y2="630"/>
+      <line class="st3" x1="300" y1="615" x2="300" y2="600"/>
+      <line class="st3" x1="300" y1="600" x2="300" y2="580"/>
+      <line class="st3" x1="300" y1="580" x2="300" y2="560"/>
+      <line class="st3" x1="300" y1="560" x2="300" y2="540"/>
+      <line class="st3" x1="300" y1="540" x2="300" y2="520"/>
+      <line class="st3" x1="300" y1="520" x2="300" y2="505"/>
+      <line class="st3" x1="300" y1="675" x2="300" y2="645"/>
+    </g>
+    <g id="_x38_04">
+      <line class="st5" x1="275" y1="500" x2="300" y2="500"/>
+      <line class="st5" x1="197.5" y1="500" x2="222.5" y2="500"/>
+      <line class="st5" x1="225" y1="500" x2="250" y2="500"/>
+      <line class="st5" x1="250" y1="500" x2="275" y2="500"/>
+      <line class="st5" x1="150" y1="500" x2="175" y2="500"/>
+      <line class="st5" x1="175" y1="500" x2="200" y2="500"/>
+      <line class="st5" x1="50" y1="500" x2="75" y2="500"/>
+      <line class="st5" x1="25" y1="500" x2="50" y2="500"/>
+      <line class="st5" x1="75" y1="500" x2="100" y2="500"/>
+      <line class="st5" x1="100" y1="500" x2="125" y2="500"/>
+      <line class="st5" x1="125" y1="500" x2="150" y2="500"/>
+    </g>
   </g>
   <g id="stops">
+    <circle class="st2" cx="355" cy="665" r="2.5"/>
     <circle class="st2" cx="300" cy="600" r="2.5"/>
     <circle class="st2" cx="300" cy="615" r="2.5"/>
     <circle class="st2" cx="300" cy="630" r="2.5"/>
@@ -120,6 +131,8 @@
     <circle class="st2" cx="300" cy="580" r="2.5"/>
     <circle class="st2" cx="300" cy="645" r="2.5"/>
     <circle class="st2" cx="305" cy="645" r="2.5"/>
-    <circle class="st2" cx="325.28" cy="665.03" r="2.5"/>
+    <circle class="st2" cx="325" cy="665" r="2.5"/>
+    <circle class="st2" cx="300" cy="675" r="2.5"/>
+    <circle class="st2" cx="300" cy="697.5" r="2.5"/>
   </g>
 </svg>
