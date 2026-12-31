@@ -116,6 +116,11 @@
         "logo": null,
         "gbfs": "https://gbfs.bcycle.com/bcycle_lametro/"
       }
+    },{
+      "id": "LAImproved",
+      "name": "LA Improved",
+      "type": "svg",
+      "file": "/public/maps/LAMetroImproved.svg"
     }
 ],
 
